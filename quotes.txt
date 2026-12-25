@@ -1,0 +1,1 @@
+Run `python scraper.py` to fetch and save the live quotes.
